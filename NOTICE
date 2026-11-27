@@ -1,0 +1,13 @@
+QuickLook.Plugin.JupyterNotebookViewer
+Copyright © 2022 zhangkaihua88
+Upstream: https://github.com/zhangkaihua88/QuickLook.Plugin.JupyterNotebookViewer (Apache-2.0)
+
+This distribution is a modified version of the upstream project, maintained by Knot-chord (2026).
+
+Changes:
+- Resources/nbv.js: removed the fixed max-width: 960px page, full-width layout, normalized margins
+- Resources/json2html.html: full-height white page, full-width container
+- Plugin.cs: PreferredSize 1280x800; replaced UtfUnknown charset detection with BOM-aware UTF-8/UTF-16 decoding
+- *.csproj: retargeted from net462 to net472; references QuickLook 4.5 Common/HtmlViewer via $(QuickLookPackageDir)
+
+The original license and copyright notices are retained. Licensed under the Apache License, Version 2.0.

@@ -1,0 +1,8 @@
+# 构建产物
+src/bin/
+src/obj/
+*.user
+.vs/
+
+# 本机临时
+*.pdb
